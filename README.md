@@ -1,2 +1,1 @@
-# AirTicketsExtend
-A text RPG game
+ AirTicketsExtend是一款以IP“机票”为世界观原型的文字RPG冒险游戏。本游戏最初剧情设计在2021年提出，初版代码极其臃肿繁琐且在终端运行（也就是一个单纯的python初学者编写水平）。后来在25年左右重制了给予对象编程且有初步UI的重制版，目前正在使用AI对游戏进行进一步优化。
